@@ -3,7 +3,7 @@
 All notable changes to this project will be documented in this file.
 
 
-## Unreleased
+## v0.4.6
 
 - docs: use the new agent-code checkout path in the README
 
