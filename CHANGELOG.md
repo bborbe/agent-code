@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 
 
+## Unreleased
+
+- fix: fetch tags in the cluster build clone initContainer (`--tags`), so `BUILD_GIT_VERSION` and the image's `org.opencontainers.image.version` label resolve the release tag instead of a short commit SHA.
+
 ## v0.4.6
 
 - docs: use the new agent-code checkout path in the README
